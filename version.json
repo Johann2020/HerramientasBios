@@ -9,12 +9,11 @@
     "Chrome.exe": "https://raw.githubusercontent.com/Johann2020/HerramientasBios/main/Chrome.exe"
   },
   "app": {
-    "version": "1.3.1",
-    "instalador": "https://github.com/Johann2020/HerramientasBios/releases/download/v1.3.1/Instalador_HerramientasBios_v1.3.1.exe",
-    "sha256": "a2c90e6f35767eccc0d7191df9ba629a8de634f4fd323b47cb35608151b584cf",
+    "version": "1.3.2",
+    "instalador": "https://github.com/Johann2020/HerramientasBios/releases/download/v1.3.2/Instalador_HerramientasBios_v1.3.2.exe",
+    "sha256": "34d3e385da2914e025c925cd9c148c88259ab9dfbc6423f3487faa6f067b1eb1",
     "cambios": [
-      "El estado de activación de Windows se actualiza sin reiniciar la app.",
-      "Desinstalador propio con programas y apps de Windows."
+      "La clave del técnico está mejor protegida."
     ]
   }
 }
